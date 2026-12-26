@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Career Restart Guide: Returnship Programs for Women in India | shiv4ngi.decodes</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/fraunces@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/fraunces@5/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5/700.css">
+<style>
+  :root{
+    --ink:#221a2e;
+    --ink-soft:#5a5066;
+    --cream:#fbf6ef;
+    --card:#ffffff;
+    --line:#ece3d6;
+    --plum:#5b2a86;
+    --plum-soft:#efe6f7;
+    --coral:#e8604c;
+    --coral-soft:#fde9e5;
+    --green:#1f7a52;
+    --green-soft:#e3f3ea;
+    --amber:#a76200;
+    --amber-soft:#fff1d9;
+    --radius:16px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--cream);color:var(--ink);
+    font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--plum)}
+  .wrap{max-width:760px;margin:0 auto;padding:0 18px}
+
+  /* Brand bar */
+  .brandbar{background:var(--ink);color:#fff}
+  .brandbar .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:12px;padding-bottom:12px;gap:12px}
+  .brand{font-weight:700;letter-spacing:.2px;text-decoration:none;color:#fff;display:flex;align-items:center;gap:10px}
+  .brand .dot{width:30px;height:30px;border-radius:50%;background:linear-gradient(135deg,var(--coral),var(--plum));display:grid;place-items:center;font-family:"Fraunces",Georgia,serif;font-size:15px}
+  .brandbar .follow{font-size:13px;font-weight:600;color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.35);padding:6px 12px;border-radius:999px;white-space:nowrap}
+
+  /* Hero */
+  header.hero{padding:40px 0 18px}
+  .eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--coral);background:var(--coral-soft);padding:5px 10px;border-radius:999px}
+  h1{font-family:"Fraunces",Georgia,serif;font-weight:700;font-size:clamp(30px,7vw,46px);line-height:1.1;margin:14px 0 12px;letter-spacing:-.5px}
+  h1 em{font-style:normal;color:var(--plum)}
+  .lede{font-size:17px;color:var(--ink-soft);margin:0 0 6px;max-width:60ch}
+  .updated{font-size:13px;color:var(--ink-soft);margin-top:10px}
+
+  /* Alert */
+  .alert{margin:22px 0 8px;background:var(--card);border:2px solid var(--coral);border-radius:var(--radius);padding:16px 18px;display:flex;gap:14px}
+  .alert .ico{font-size:24px;line-height:1}
+  .alert strong{display:block;font-size:16px;margin-bottom:2px}
+  .alert p{margin:0;font-size:15px;color:var(--ink-soft)}
+
+  /* Quick start */
+  .quick{margin:22px 0;background:var(--plum);color:#fff;border-radius:var(--radius);padding:20px}
+  .quick h2{font-family:"Fraunces",Georgia,serif;font-size:21px;margin:0 0 10px}
+  .quick ol{margin:0;padding-left:20px}
+  .quick li{margin:6px 0}
+  .quick a{color:#fff;font-weight:600}
+
+  /* Filters */
+  .filters{position:sticky;top:0;z-index:5;background:var(--cream);padding:12px 0;border-bottom:1px solid var(--line)}
+  .filters .label{font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--ink-soft);margin-bottom:8px}
+  .chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chip{flex:0 0 auto;font:inherit;font-size:14px;font-weight:600;border:1.5px solid var(--line);background:var(--card);color:var(--ink);padding:8px 14px;border-radius:999px;cursor:pointer}
+  .chip[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .count{font-size:13px;color:var(--ink-soft);margin-top:8px}
+
+  /* Cards */
+  .list{display:grid;gap:16px;padding:18px 0 10px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:0 1px 0 rgba(34,26,46,.03)}
+  .card[hidden]{display:none}
+  .card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+  .num{font-family:"Fraunces",Georgia,serif;font-size:14px;font-weight:700;color:var(--coral)}
+  .card h3{font-family:"Fraunces",Georgia,serif;font-size:23px;line-height:1.2;margin:2px 0 2px}
+  .company{font-size:14px;color:var(--ink-soft);margin:0}
+  .status{flex:0 0 auto;font-size:12px;font-weight:700;padding:5px 10px;border-radius:999px;white-space:nowrap}
+  .status.open{background:var(--green-soft);color:var(--green)}
+  .status.batch{background:var(--amber-soft);color:var(--amber)}
+
+  .facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}
+  .fact{background:var(--cream);border-radius:12px;padding:10px 12px}
+  .fact .k{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.8px;color:var(--ink-soft)}
+  .fact .v{font-size:15px;font-weight:600;margin-top:2px}
+  @media (max-width:340px){.facts{grid-template-columns:1fr}}
+
+  .card h4{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--plum);margin:16px 0 6px}
+  .card ul,.card ol{margin:0;padding-left:20px}
+  .card li{margin:4px 0;font-size:15px}
+  .note{font-size:14px;background:var(--plum-soft);border-radius:10px;padding:10px 12px;margin-top:12px}
+
+  .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+  .btn{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:700;font-size:15px;padding:12px 16px;border-radius:12px;min-height:44px}
+  .btn.primary{background:var(--coral);color:#fff}
+  .btn.secondary{background:var(--card);color:var(--ink);border:1.5px solid var(--line)}
+  .btn:focus-visible,.chip:focus-visible{outline:3px solid var(--plum);outline-offset:2px}
+
+  /* Sections */
+  section.block{margin:30px 0}
+  section.block h2{font-family:"Fraunces",Georgia,serif;font-size:26px;margin:0 0 12px}
+  .tips{display:grid;gap:12px}
+  .tip{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+  .tip strong{display:block;margin-bottom:2px}
+  .tip p{margin:0;font-size:15px;color:var(--ink-soft)}
+  .bonus{background:var(--card);border:1px dashed var(--plum);border-radius:14px;padding:16px;margin-top:12px}
+  .bonus h3{margin:0 0 4px;font-size:18px}
+  .bonus p{margin:0 0 8px;font-size:15px;color:var(--ink-soft)}
+
+  footer{background:var(--ink);color:#fff;margin-top:40px;padding:32px 0 40px;text-align:center}
+  footer .big{font-family:"Fraunces",Georgia,serif;font-size:22px;margin:0 0 6px}
+  footer p{margin:6px 0;color:rgba(255,255,255,.75);font-size:14px}
+  footer a.ig{display:inline-block;margin-top:12px;background:linear-gradient(135deg,var(--coral),var(--plum));color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:999px}
+  .disclaimer{font-size:12px !important;max-width:56ch;margin:18px auto 0 !important}
+</style>
+</head>
+<body>
+
+<div class="brandbar">
+  <div class="wrap">
+    <a class="brand" href="https://www.instagram.com/shiv4ngi.decodes/" target="_blank" rel="noopener"><span class="dot">s</span>shiv4ngi.decodes</a>
+    <a class="follow" href="https://www.instagram.com/shiv4ngi.decodes/" target="_blank" rel="noopener">Follow on Instagram</a>
+  </div>
+</div>
+
+<main class="wrap">
+  <header class="hero">
+    <span class="eyebrow">Career Restart Guide · India</span>
+    <h1>Career gap? These companies <em>want</em> to hire you back.</h1>
+    <p class="lede">9 real "returnship" programs in India. Big companies hire women coming back after a career break, then train and mentor them. Below you'll find who can apply, what you get, and the direct official link to apply.</p>
+    <p class="updated">Last checked: 20 December 2026 · Details change, so always confirm on the official page before applying.</p>
+  </header>
+
+  <div class="alert" role="note">
+    <div class="ico" aria-hidden="true">🚩</div>
+    <div>
+      <strong>Applying is 100% free. Never pay anyone.</strong>
+      <p>These are real jobs and paid internships. The company pays <em>you</em>. If anyone asks for a "registration fee", "training fee" or "security deposit", it's a scam. Apply only through the official company links below. Report fraud at <a href="https://cybercrime.gov.in" target="_blank" rel="noopener">cybercrime.gov.in</a>.</p>
+    </div>
+  </div>
+
+  <div class="quick">
+    <h2>Short on time? Start here 👇</h2>
+    <ol>
+      <li><a href="#tata-scip">Tata SCIP</a>: no limit on gap length, open all year</li>
+      <li><a href="#uber">Uber uReturn</a>: open all year, includes interview prep</li>
+      <li><a href="#amazon">Amazon rekindle</a>: tech and non-tech roles</li>
+      <li>IT background? Add <a href="#hcltech">HCLTech</a>. Gap of 2+ years? Add <a href="#accenture">Accenture</a> and <a href="#goldman">Goldman Sachs</a>.</li>
+    </ol>
+  </div>
+
+  <nav class="filters" aria-label="Filter programs">
+    <div class="label">Filter programs</div>
+    <div class="chips" role="group">
+      <button class="chip" data-filter="all" aria-pressed="true">All</button>
+      <button class="chip" data-filter="open" aria-pressed="false">Open all year</button>
+      <button class="chip" data-filter="batch" aria-pressed="false">Batch-wise</button>
+      <button class="chip" data-filter="any" aria-pressed="false">Any background</button>
+      <button class="chip" data-filter="tech" aria-pressed="false">Tech / Engineering</button>
+      <button class="chip" data-filter="long" aria-pressed="false">Gap 2+ years</button>
+    </div>
+    <div class="count" id="count" aria-live="polite">Showing all 9 programs</div>
+  </nav>
+
+  <div class="list" id="list">
+
+    <!-- 1 TATA SCIP -->
+    <article class="card" id="tata-scip" data-tags="open any long">
+      <div class="card-top">
+        <div>
+          <div class="num">01</div>
+          <h3>Tata SCIP</h3>
+          <p class="company">Second Careers Inspiring Possibilities · Tata Group</p>
+        </div>
+        <span class="status open">Open all year</span>
+      </div>
+      <div class="facts">
+        <div class="fact"><div class="k">Gap needed</div><div class="v">Any length, no limit</div></div>
+        <div class="fact"><div class="k">Experience</div><div class="v">No minimum</div></div>
+        <div class="fact"><div class="k">Role type</div><div class="v">Consulting project or full-time job</div></div>
+        <div class="fact"><div class="k">Where</div><div class="v">Across Tata companies</div></div>
+      </div>
+      <h4>Who can apply</h4>
+      <ul>
+        <li>Women who are not currently working full-time as a company employee.</li>
+        <li>Freelancing or project work is fine. If you run your own venture, you can apply if more than 50% of your time is free.</li>
+      </ul>
+      <h4>What you get</h4>
+      <ul>
+        <li>Contract consulting work, usually 6 months to 1 year (can be extended), <strong>or</strong> a full-time job with the hiring Tata company.</li>
+        <li>Mentorship and access to Tata's support policies.</li>
+      </ul>
+      <h4>How to apply</h4>
+      <ol>
+        <li>Register on the SCIP portal and complete your profile.</li>
+        <li>Log in, upload your latest resume and make sure "My Profile" shows 100% complete.</li>
+        <li>Apply to roles. Shortlisted candidates are contacted for an interaction.</li>
+        <li>Check back often, because Tata companies add new roles regularly.</li>
+      </ol>
+      <div class="actions">
+        <a class="btn primary" href="https://chroma.tcsapps.com/webhcm/tcop-scip/register" target="_blank" rel="noopener">Register →</a>
+        <a class="btn secondary" href="https://www.tata.com/careers/programs/scip/jobs" target="_blank" rel="noopener">Browse SCIP jobs</a>
+        <a class="btn secondary" href="https://www.tata.com/careers/programs/scip/overview" target="_blank" rel="noopener">Program details</a>
+      </div>
+    </article>
+
+    <!-- 2 UBER -->
+    <article class="card" id="uber" data-tags="open any">
+      <div class="card-top">
+        <div>
+          <div class="num">02</div>
+          <h3>uReturn</h3>
+          <p class="company">Uber India</p>
+        </div>
+        <span class="status open">Open all year</span>
+      </div>
+      <div class="facts">
+        <div class="fact"><div class="k">Gap needed</div><div class="v">6+ months</div></div>
+        <div class="fact"><div class="k">Experience</div><div class="v">3+ years</div></div>
+        <div class="fact"><div class="k">Role type</div><div class="v">Full-time jobs</div></div>
+        <div class="fact"><div class="k">Where</div><div class="v">Any Uber office in India</div></div>
+      </div>
+      <h4>Who can apply</h4>
+      <ul>
+        <li>Women currently on a career break of at least 6 months, with at least 3 years of earlier work experience.</li>
+      </ul>
+      <h4>What you get</h4>
+      <ul>
+        <li>Before the assessments: 1:1 mentoring, interview prep, and refreshers on analytical, coding and problem-solving skills.</li>
+        <li>After joining: a mentor, plus monthly check-ins for the first 3 months.</li>
+      </ul>
+      <h4>How to apply</h4>
+      <ol>
+        <li>Click "I'm interested" and register. Registration is open all year.</li>
+        <li>You'll be considered for open roles that match your function (for example tax, DevOps, operations).</li>
+      </ol>
+      <div class="actions">
+        <a class="btn primary" href="https://flows.beamery.com/uber/ureturn" target="_blank" rel="noopener">Register interest →</a>
+        <a class="btn secondary" href="https://jobs.uber.com/en/teams/emerging-talent/ureturn/" target="_blank" rel="noopener">Program details</a>
+      </div>
+    </article>
+
+    <!-- 3 AMAZON -->
+    <article class="card" id="amazon" data-tags="open any">
+      <div class="card-top">
+        <div>
+          <div class="num">03</div>
+          <h3>rekindle</h3>
+          <p class="company">Amazon India</p>
+        </div>
+        <span class="status open">Rolling roles</span>
+      </div>
+      <div class="facts">
+        <div class="fact"><div class="k">Gap needed</div><div class="v">12+ months</div></div>
+        <div class="fact"><div class="k">Experience</div><div class="v">Must match the job</div></div>
+        <div class="fact"><div class="k">Role type</div><div class="v">Tech &amp; non-tech</div></div>
+        <div class="fact"><div class="k">Note</div><div class="v">Some roles are fixed-term</div></div>
+      </div>
+      <h4>Who can apply</h4>
+      <ul>
+        <li>Women with a career break of 12 months or more, for any reason, who meet the requirements of the specific role.</li>
+      </ul>
+      <h4>What you get</h4>
+      <ul>
+        <li>Help preparing for online assessments and interviews during hiring.</li>
+        <li>A rekindle orientation once selected, plus mentoring and on-the-job learning.</li>
+        <li>Flexible work options depending on the role.</li>
+      </ul>
+      <h4>How to apply</h4>
+      <ol>
+        <li>Open the rekindle page and click "Explore open roles".</li>
+        <li>Apply to postings marked as part of rekindle.</li>
+        <li>Read each posting carefully. Some say "Fixed Term Contractual role", others are permanent.</li>
+      </ol>
+      <div class="actions">
+        <a class="btn primary" href="https://atoz.amazon/en-us/jobs/career-programs/rekindle" target="_blank" rel="noopener">See rekindle roles →</a>
+        <a class="btn secondary" href="https://atoz.amazon/jobs/" target="_blank" rel="noopener">All Amazon jobs</a>
+      </div>
+    </article>
+
+    <!-- 4 HCLTECH -->
+    <article class="card" id="hcltech" data-tags="open tech">
+      <div class="card-top">
+        <div>
+          <div class="num">04</div>
+          <h3>Returnship</h3>
+          <p class="company">HCLTech</p>
+        </div>
+        <span class="status open">Open registration</span>
+      </div>
+      <div class="facts">
+        <div class="fact"><div class="k">Gap needed</div><div class="v">No minimum stated</div></div>
+        <div class="fact"><div class="k">Experience</div><div class="v">2+ years in tech</div></div>
+        <div class="fact"><div class="k">Background</div><div class="v">IT only</div></div>
+        <div class="fact"><div class="k">Perks</div><div class="v">Flexible working</div></div>
+      </div>
+      <h4>Who can apply</h4>
+      <ul>
+        <li>Women from IT backgrounds with past experience in a technology skill (for example Java, Spring, React, Redux).</li>
+        <li>At least 2 years of work experience and a graduate degree in IT or a related field.</li>
+      </ul>
+      <h4>What you get</h4>
+      <ul>
+        <li>Refresher training on existing skills, new skills, career development programs and flexible work arrangements.</li>
+      </ul>
+      <h4>How to apply</h4>
+      <ol>
+        <li>Fill in the registration form: personal details, skills, experience and gap length.</li>
+        <li>Upload your resume (PDF, DOC or DOCX, max 2 MB).</li>
+        <li>Selection follows registration.</li>
+      </ol>
+      <div class="actions">
+        <a class="btn primary" href="https://www.hcltech.com/careers/returnship#form" target="_blank" rel="noopener">Fill the form →</a>
+      </div>
+    </article>
+
+    <!-- 5 SALESFORCE -->
+    <article class="card" id="salesforce" data-tags="open any">
+      <div class="card-top">
+        <div>
+          <div class="num">05</div>
+          <h3>Return to Work</h3>
+          <p class="company">Salesforce India</p>
+        </div>
+        <span class="status open">Rolling roles</span>
+      </div>
+      <div class="facts">
+        <div class="fact"><div class="k">Gap needed</div><div class="v">Usually 1+ year (flexible)</div></div>
+        <div class="fact"><div class="k">Duration</div><div class="v">6 months</div></div>
+        <div class="fact"><div class="k">Teams</div><div class="v">Sales, Tech &amp; Product, Customer Success</div></div>
+        <div class="fact"><div class="k">After</div><div class="v">Can convert to full-time</div></div>
+      </div>
+      <h4>Who can apply</h4>
+      <ul>
+        <li>Professionals in India returning after a career break, especially women and working mothers.</li>
+        <li>Most candidates have a 1+ year break, but this isn't a strict cutoff.</li>
+      </ul>
+      <h4>What you get</h4>
+      <ul>
+        <li>A 6-month returnship with on-the-job training. Good for a <strong>career switch</strong> into sales, tech or customer success.</li>
+        <li>Can turn into a full-time role based on performance and team fit.</li>
+      </ul>
+      <h4>How to apply</h4>
+      <ol>
+        <li>Open the program page and click "Apply today" to see current openings.</li>
+        <li>Or join Salesforce's Talent Community to hear about new roles.</li>
+      </ol>
+      <div class="actions">
+        <a class="btn primary" href="https://www.salesforce.com/company/careers/jobs/" target="_blank" rel="noopener">See openings →</a>
+        <a class="btn secondary" href="https://www.salesforce.com/company/careers/talent-programs/india-return-work/" target="_blank" rel="noopener">Program details</a>
+      </div>
+    </article>
+
+    <!-- 6 ACCENTURE -->
+    <article class="card" id="accenture" data-tags="open any long">
+      <div class="card-top">
+        <div>
+          <div class="num">06</div>
+          <h3>Career Reboot</h3>
+          <p class="company">Accenture India</p>
+        </div>
+        <span class="status open">Rolling roles</span>
+      </div>
+      <div class="facts">
+        <div class="fact"><div class="k">Gap needed</div><div class="v">2+ years (over 24 months)</div></div>
+        <div class="fact"><div class="k">Role type</div><div class="v">Full-time + some internships</div></div>
+        <div class="fact"><div class="k">Areas</div><div class="v">Ops, Consulting, Corporate, Tech</div></div>
+        <div class="fact"><div class="k">Rule</div><div class="v">1 application at a time</div></div>
+      </div>
+      <h4>Who can apply</h4>
+      <ul>
+        <li>People with a career break of <strong>more than 24 months</strong>. A shorter gap is not eligible.</li>
+      </ul>
+      <h4>What you get</h4>
+      <ul>
+        <li>Full-time roles in Operations, Strategy &amp; Consulting, Corporate Functions and Technology.</li>
+        <li>Internships only in Strategy &amp; Consulting.</li>
+      </ul>
+      <h4>How to apply</h4>
+      <ol>
+        <li>Pick <strong>one</strong> role on the Career Reboot page. You can apply to only one role at a time.</li>
+        <li>Selection: screening, then assessments, then interviews.</li>
+        <li>For internships, use the separate "Apply for internship" link (Accenture campus portal).</li>
+      </ol>
+      <div class="actions">
+        <a class="btn primary" href="https://www.accenture.com/in-en/careers/life-at-accenture/career-reboot-program" target="_blank" rel="noopener">See roles &amp; apply →</a>
+        <a class="btn secondary" href="https://indiacampus.accenture.com" target="_blank" rel="noopener">Internship portal</a>
+      </div>
+    </article>
+
+    <!-- 7 MAHINDRA -->
+    <article class="card" id="mahindra" data-tags="open any">
+      <div class="card-top">
+        <div>
+          <div class="num">07</div>
+          <h3>SOAR</h3>
+          <p class="company">Mahindra Group</p>
+        </div>
+        <span class="status open">Rolling roles</span>
+      </div>
+      <div class="facts">
+        <div class="fact"><div class="k">Gap needed*</div><div class="v">6 months – 3 years</div></div>
+        <div class="fact"><div class="k">Experience*</div><div class="v">5+ years</div></div>
+        <div class="fact"><div class="k">Role type</div><div class="v">Full-time or half-day job-share</div></div>
+        <div class="fact"><div class="k">Support</div><div class="v">Buddy + mentor for 6 months</div></div>
+      </div>
+      <h4>Who can apply</h4>
+      <ul>
+        <li>Women with earlier professional experience returning after a break.</li>
+        <li>*These were the criteria at launch (January 2025). Check the SOAR page for current terms.</li>
+      </ul>
+      <h4>What you get</h4>
+      <ul>
+        <li>Full-time roles matched to your experience, <strong>or</strong> part-time / job-sharing roles (half-days, proportionate pay).</li>
+        <li>An induction at Mahindra Leadership University, a female buddy colleague for 6 months, and a senior mentor outside your reporting line.</li>
+      </ul>
+      <h4>How to apply</h4>
+      <ol>
+        <li>Each Mahindra business posts its own SOAR roles on its careers page.</li>
+        <li>Find the business that fits your background (auto, finance, IT, real estate and others) and apply there.</li>
+      </ol>
+      <div class="actions">
+        <a class="btn primary" href="https://www.mahindra.com/career/SOAR" target="_blank" rel="noopener">SOAR page →</a>
+        <a class="btn secondary" href="https://jobs.mahindracareers.com/" target="_blank" rel="noopener">Mahindra job search</a>
+      </div>
+    </article>
+
+    <!-- 8 GOLDMAN -->
+    <article class="card" id="goldman" data-tags="batch any long">
+      <div class="card-top">
+        <div>
+          <div class="num">08</div>
+          <h3>India Returnship</h3>
+          <p class="company">Goldman Sachs</p>
+        </div>
+        <span class="status batch">Batch-wise</span>
+      </div>
+      <div class="facts">
+        <div class="fact"><div class="k">Gap needed</div><div class="v">2+ years</div></div>
+        <div class="fact"><div class="k">Pay</div><div class="v">Paid program</div></div>
+        <div class="fact"><div class="k">Duration</div><div class="v">12 weeks</div></div>
+        <div class="fact"><div class="k">Where</div><div class="v">Bengaluru &amp; Hyderabad</div></div>
+      </div>
+      <h4>Who can apply</h4>
+      <ul>
+        <li>Previously employed professionals who have been out of the workforce for <strong>2 or more years</strong>.</li>
+      </ul>
+      <h4>What you get</h4>
+      <ul>
+        <li>A paid 12-week returnship. Recent batches had engineering and non-engineering tracks. Roles depend on business needs in each division.</li>
+      </ul>
+      <h4>How to apply</h4>
+      <ol>
+        <li>Dates for the next batch weren't published when this was checked. Bookmark the program page and check every few weeks.</li>
+        <li>When the batch opens, apply through the Goldman Sachs careers site.</li>
+      </ol>
+      <div class="actions">
+        <a class="btn primary" href="https://www.goldmansachs.com/worldwide/india/careers/india-returnship" target="_blank" rel="noopener">Program page →</a>
+        <a class="btn secondary" href="https://higher.gs.com/" target="_blank" rel="noopener">GS open roles</a>
+      </div>
+    </article>
+
+    <!-- 9 TATA TECHNOLOGIES -->
+    <article class="card" id="tata-tech" data-tags="batch tech">
+      <div class="card-top">
+        <div>
+          <div class="num">09</div>
+          <h3>#Reignite</h3>
+          <p class="company">Tata Technologies</p>
+        </div>
+        <span class="status batch">Yearly (≈ Jan–Feb)</span>
+      </div>
+      <div class="facts">
+        <div class="fact"><div class="k">Gap needed</div><div class="v">6+ months</div></div>
+        <div class="fact"><div class="k">Background</div><div class="v">Engineering graduates</div></div>
+        <div class="fact"><div class="k">Training</div><div class="v">6–8 weeks + 1-month paid internship</div></div>
+        <div class="fact"><div class="k">2024 batch</div><div class="v">90 shortlisted → 16 hired</div></div>
+      </div>
+      <h4>Who can apply</h4>
+      <ul>
+        <li>Only women engineering graduates on a career break of at least 6 months.</li>
+      </ul>
+      <h4>What you get (3 stages)</h4>
+      <ol>
+        <li><strong>Explore:</strong> orientation sessions led by women experts.</li>
+        <li><strong>Elevate:</strong> 6–8 weeks of training in soft skills, technical skills and domain projects.</li>
+        <li><strong>Engage:</strong> a month-long paid internship on live projects. Top performers can be hired. Everyone else gets a certificate.</li>
+      </ol>
+      <h4>How to apply</h4>
+      <ol>
+        <li>This runs once a year. Applications closed 26 Jan in 2024 and 24 Feb in 2025.</li>
+        <li>Watch the Reignite page from January for the next batch, then apply on the hiring page.</li>
+      </ol>
+      <div class="actions">
+        <a class="btn primary" href="https://www.tatatechnologies.com/reignite/" target="_blank" rel="noopener">Reignite page →</a>
+        <a class="btn secondary" href="https://www.tatatechnologies.com/in/reignite-hiring/" target="_blank" rel="noopener">Hiring page</a>
+      </div>
+    </article>
+
+  </div>
+
+  <section class="block">
+    <h2>Find even more openings</h2>
+    <div class="bonus">
+      <h3>HerKey (formerly JobsForHer)</h3>
+      <p>India's biggest career platform for women restarting after a break. Many returnship openings, including Amazon rekindle, get posted here. Thousands of companies hire through it, and it offers free mentoring and upskilling sessions.</p>
+      <a class="btn secondary" href="https://herkey.com/" target="_blank" rel="noopener">Visit HerKey →</a>
+    </div>
+    <div class="bonus">
+      <h3>IHCL "Second That!" (hospitality)</h3>
+      <p>Taj Hotels' parent company runs a restart program for women who have been out of work for 6+ months. Good if you're not from a tech background.</p>
+      <a class="btn secondary" href="https://www.tata.com/newsroom/careers/ihcl-second-that-women-professional-comeback" target="_blank" rel="noopener">Read about it →</a>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>5 tips before you apply</h2>
+    <div class="tips">
+      <div class="tip"><strong>1. Apply to 3–4 at once</strong><p>Start with the always-open ones (Tata SCIP, Uber, Amazon). They take 15 minutes each.</p></div>
+      <div class="tip"><strong>2. Check the gap rule first</strong><p>Amazon needs 12+ months. Accenture and Goldman need 2+ years. Tata SCIP has no limit.</p></div>
+      <div class="tip"><strong>3. Don't hide the gap on your resume</strong><p>Write it plainly, for example "Career break (2022–2025): family care". These programs are built for exactly this.</p></div>
+      <div class="tip"><strong>4. Add one recent thing you learned</strong><p>A short online course or certificate from the last 6 months shows you're ready to come back.</p></div>
+      <div class="tip"><strong>5. Complete your profile 100%</strong><p>Portals like Tata SCIP shortlist from complete profiles. Half-filled profiles often get skipped.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="big">Made with ❤️ by shiv4ngi.decodes</p>
+    <p>Tech careers, remote jobs &amp; career restarts, decoded in simple Hinglish.</p>
+    <p>Know someone on a career break? Send this page to her.</p>
+    <a class="ig" href="https://www.instagram.com/shiv4ngi.decodes/" target="_blank" rel="noopener">Follow @shiv4ngi.decodes</a>
+    <p class="disclaimer">Information collected from each company's official careers pages, checked on 20 December 2026. Programs, eligibility and dates can change at any time. Always confirm on the official page before applying. shiv4ngi.decodes is not affiliated with any company listed here.</p>
+  </div>
+</footer>
+
+<script>
+  (function(){
+    var chips = document.querySelectorAll('.chip');
+    var cards = document.querySelectorAll('.card');
+    var count = document.getElementById('count');
+    var labels = {all:'all',open:'open all year',batch:'batch-wise',any:'for any background',tech:'for tech / engineering',long:'that accept a 2+ year gap'};
+    chips.forEach(function(chip){
+      chip.addEventListener('click', function(){
+        var f = chip.getAttribute('data-filter');
+        chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+        var shown = 0;
+        cards.forEach(function(card){
+          var tags = (card.getAttribute('data-tags') || '').split(' ');
+          var show = f === 'all' || tags.indexOf(f) !== -1;
+          card.hidden = !show;
+          if (show) shown++;
+        });
+        count.textContent = f === 'all' ? 'Showing all ' + shown + ' programs' : 'Showing ' + shown + ' program' + (shown === 1 ? '' : 's') + ' ' + labels[f];
+      });
+    });
+  })();
+</script>
+</body>
+</html>
